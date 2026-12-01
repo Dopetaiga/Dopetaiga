@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="wave divider">
   <defs>
     <linearGradient id="w" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#58a6ff"/>
-      <stop offset="0.25" stop-color="#a371f7"/>
-      <stop offset="0.5" stop-color="#f778ba"/>
-      <stop offset="0.75" stop-color="#a371f7"/>
-      <stop offset="1" stop-color="#58a6ff"/>
+      <stop offset="0" stop-color="#8f608c"/>
+      <stop offset="0.25" stop-color="#d47870"/>
+      <stop offset="0.5" stop-color="#fcc268"/>
+      <stop offset="0.75" stop-color="#d47870"/>
+      <stop offset="1" stop-color="#8f608c"/>
     </linearGradient>
   </defs>
   <style>

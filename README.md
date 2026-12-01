@@ -1,16 +1,17 @@
 <picture>
-  <img src="assets/banner.svg" width="100%" alt="Dopetaiga banner" />
+  <source media="(max-width: 600px)" srcset="assets/taiga-classroom-mobile.webp" />
+  <img src="assets/taiga-classroom.webp" width="100%" alt="Dopetaiga — TypeScript · Python · Web. Taiga Aisaka by a classroom window at sunset." />
 </picture>
 
 <div align="center">
-  <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ADopetaiga&amp;type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ADopetaiga&amp;style=for-the-badge&amp;label=Merged%20PRs&amp;color=a371f7&amp;labelColor=0d1117&amp;logo=github" alt="Merged PRs by Dopetaiga in public repositories" /></a>
-  <a href="https://github.com/Dopetaiga?tab=followers"><img src="https://img.shields.io/github/followers/Dopetaiga?style=for-the-badge&color=58a6ff&labelColor=0d1117&logo=github" alt="followers" /></a>
-  <a href="https://github.com/Dopetaiga?tab=repositories"><img src="https://img.shields.io/github/stars/Dopetaiga?affiliations=OWNER&style=for-the-badge&color=a371f7&labelColor=0d1117&logo=github" alt="stars" /></a>
-  <a href="https://github.com/jj-vcs"><img src="https://img.shields.io/badge/org-jj--vcs%20member-58a6ff?style=for-the-badge&color=a371f7&labelColor=0d1117&logo=github" alt="jj-vcs member" /></a>
+  <a href="https://github.com/search?q=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ADopetaiga&amp;type=pullrequests"><img src="https://img.shields.io/github/issues-search?query=is%3Apr%20is%3Amerged%20is%3Apublic%20author%3ADopetaiga&amp;style=for-the-badge&amp;label=Merged%20PRs&amp;color=fcc268&amp;labelColor=2e3240&amp;logo=github" alt="Merged PRs by Dopetaiga in public repositories" /></a>
+  <a href="https://github.com/Dopetaiga?tab=followers"><img src="https://img.shields.io/github/followers/Dopetaiga?style=for-the-badge&color=8f608c&labelColor=2e3240&logo=github" alt="followers" /></a>
+  <a href="https://github.com/Dopetaiga?tab=repositories"><img src="https://img.shields.io/github/stars/Dopetaiga?affiliations=OWNER&style=for-the-badge&color=f9a75b&labelColor=2e3240&logo=github" alt="stars" /></a>
+  <a href="https://github.com/jj-vcs"><img src="https://img.shields.io/badge/org-jj--vcs%20member-9e393a?style=for-the-badge&labelColor=2e3240&logo=github" alt="jj-vcs member" /></a>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&width=480&lines=Hello%2C+I'm+Dopetaiga!;Welcome+to+my+GitHub+profile!;TypeScript+%7C+Python+%7C+Web+%7C+Automation;Keep+coding%2C+keep+learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=A66D54&center=true&vCenter=true&width=480&lines=Hello%2C+I'm+Dopetaiga!;Welcome+to+my+GitHub+profile!;TypeScript+%7C+Python+%7C+Web;Keep+coding%2C+keep+learning" alt="Typing SVG" />
 </div>
 
 ---
@@ -39,9 +40,9 @@
 </picture>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDopetaiga&query=%24.public_repos&label=repos&style=flat-square&color=3fb950&labelColor=0d1117&cacheSeconds=86400" alt="public repos" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3ADopetaiga&query=%24.total_count&label=total%20commits&style=flat-square&color=f0883e&labelColor=0d1117&cacheSeconds=86400" alt="total commits" />
-  <img src="https://img.shields.io/badge/since-2022-8b949e?style=flat-square&labelColor=0d1117" alt="since 2022" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FDopetaiga&query=%24.public_repos&label=repos&style=flat-square&color=8f608c&labelColor=2e3240&cacheSeconds=86400" alt="public repos" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fcommits%3Fq%3Dauthor%3ADopetaiga&query=%24.total_count&label=total%20commits&style=flat-square&color=f9a75b&labelColor=2e3240&cacheSeconds=86400" alt="total commits" />
+  <img src="https://img.shields.io/badge/since-2022-67445c?style=flat-square&labelColor=2e3240" alt="since 2022" />
 </div>
 
 <!--
