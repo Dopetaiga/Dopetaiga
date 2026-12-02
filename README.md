@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/taiga-classroom-mobile.webp" />
-  <img src="assets/taiga-classroom.webp" width="100%" alt="Dopetaiga — TypeScript · Python · Web. Taiga Aisaka by a classroom window at sunset." />
+  <source media="(max-width: 600px)" srcset="assets/taiga-classroom-mobile.webp?v=chalkboard" />
+  <img src="assets/taiga-classroom.webp?v=chalkboard" width="100%" alt="Dopetaiga in chalk beside a tiger doodle, with Taiga Aisaka by the classroom window at sunset." />
 </picture>
 
 <div align="center">
