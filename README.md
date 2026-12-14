@@ -17,8 +17,8 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Studying at **Southeast University (SEU)**, based in Shanghai
-- 🤖 Focusing on **AI coding agents**, **ACP (Agent Client Protocol)** tooling, and developer infrastructure
+- 🎓 Studying **Cybersecurity** at **Southeast University (SEU)**
+- 🤖 Focusing on **Agent**, **ACP (Agent Client Protocol)** tooling, and developer infrastructure
 - 🦀 Contributing to **[jj-vcs/jj](https://github.com/jj-vcs/jj)** — a Git-compatible VCS written in **Rust**
 - 💬 Ask me about **TypeScript, Python, Rust, and AI agent engineering**
 - 📫 Reach me at [dopetaiga@gmail.com](mailto:dopetaiga@gmail.com)
