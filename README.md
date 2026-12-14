@@ -17,8 +17,8 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Studying **Cybersecurity** at **Southeast University (SEU)**
-- 🤖 Focusing on **Agent**, **ACP (Agent Client Protocol)** tooling, and developer infrastructure
+- 🎓 Studying at **Southeast University (SEU)**, based in Shanghai
+- 🤖 Focusing on **AI coding agents**, **ACP (Agent Client Protocol)** tooling, and developer infrastructure
 - 🦀 Contributing to **[jj-vcs/jj](https://github.com/jj-vcs/jj)** — a Git-compatible VCS written in **Rust**
 - 💬 Ask me about **TypeScript, Python, Rust, and AI agent engineering**
 - 📫 Reach me at [dopetaiga@gmail.com](mailto:dopetaiga@gmail.com)
@@ -26,7 +26,7 @@
 ### 🧩 Open Source & Projects
 
 - **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** — Grouped Claude sessions by their last `/cd` workspace and fixed S3 provider preset persistence
-- **[yetone/magpie](https://github.com/yetone/magpie)** — Contributing to model relay, provider compatibility, and Windows agent catalog fixes
+- **[yetone/magpie](https://github.com/yetone/magpie)** — Contributed Windows agent catalog path cleanup (credited in [v0.1.4130](https://github.com/yetone/magpie/releases/tag/v0.1.4130)) and ongoing model relay / provider compatibility fixes
 - **[jj-vcs/jj](https://github.com/jj-vcs/jj)** *(org member)* — Contributing to Git index mode handling and builtin binary conflict merge tooling in Rust
 - **[agentclientprotocol/agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol)** — Protocol specs & RFDs for ACP v1/v2 (session methods, quota & idempotency) and Rust Windows rustdoc fixes
 - **[Javis603/token-monitor](https://github.com/Javis603/token-monitor)** — Added per-tool session subtotal reporting
