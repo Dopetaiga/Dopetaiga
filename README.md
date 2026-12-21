@@ -18,21 +18,20 @@
 ### 🧑‍💻 About me
 
 - 🎓 Studying at **Southeast University (SEU)**, based in Shanghai
-- 🤖 Focusing on **AI coding agents**, **ACP (Agent Client Protocol)** tooling, and developer infrastructure
-- 🦀 Contributing to **[jj-vcs/jj](https://github.com/jj-vcs/jj)** — a Git-compatible VCS written in **Rust**
-- 💬 Ask me about **TypeScript, Python, Rust, and AI agent engineering**
+- 🤖 I build tools that help developers **coordinate coding agents**, resume interrupted sessions, and review sensitive actions.
+- 🧑‍💻 I mostly write **TypeScript** and **Python** and contribute to **[Jujutsu (jj-vcs)](https://github.com/jj-vcs/jj)**.
 - 📫 Reach me at [dopetaiga@gmail.com](mailto:dopetaiga@gmail.com)
 
 ### 🧩 Open Source & Projects
 
+- **[zszz3/AgentHerd](https://github.com/zszz3/AgentHerd)** — A local workspace for coordinating coding agents. I added [mode checks for new and resumed sessions in an ACP integration](https://github.com/zszz3/AgentHerd/pull/203) and fixed [approval prompts for bulk deletions on Windows](https://github.com/zszz3/AgentHerd/pull/194).
+- **[Agent Client Protocol (ACP)](https://github.com/agentclientprotocol/agent-client-protocol)** — Documented [stable session methods in v1](https://github.com/agentclientprotocol/agent-client-protocol/pull/3096) and clarified [retry rules for quota requests and notifications](https://github.com/agentclientprotocol/agent-client-protocol/pull/3095) in the v2 draft.
+- **[william0wang/zcode-acp](https://github.com/william0wang/zcode-acp)** — Queued [session cleanup for offline workspaces](https://github.com/william0wang/zcode-acp/pull/496) and [made prompt retries idempotent across relay restarts](https://github.com/william0wang/zcode-acp/pull/579).
+- **[yetone/magpie](https://github.com/yetone/magpie)** — Added [diagnostics for repeated tool rejections](https://github.com/yetone/magpie/commit/bedb16e41029ba6babe1665516209f566de2f983) and helped fix [retries for OpenAI rate limits that mention billing](https://github.com/yetone/magpie/commit/287aab18af64633b82f5c5584d51da68b9a10305). Also credited in [v0.1.4130](https://github.com/yetone/magpie/releases/tag/v0.1.4130).
+- **[jj-vcs/jj](https://github.com/jj-vcs/jj)** *(org member)* — Fixed [executable-bit syncing with the Git index](https://github.com/jj-vcs/jj/pull/10839) and taught the built-in merge tool to [display binary conflicts](https://github.com/jj-vcs/jj/pull/10749).
 - **[farion1231/cc-switch](https://github.com/farion1231/cc-switch)** — Grouped Claude sessions by their last `/cd` workspace and fixed S3 provider preset persistence
-- **[yetone/magpie](https://github.com/yetone/magpie)** — Contributed Windows agent catalog path cleanup (credited in [v0.1.4130](https://github.com/yetone/magpie/releases/tag/v0.1.4130)) and ongoing model relay / provider compatibility fixes
-- **[jj-vcs/jj](https://github.com/jj-vcs/jj)** *(org member)* — Contributing to Git index mode handling and builtin binary conflict merge tooling in Rust
-- **[agentclientprotocol/agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol)** — Protocol specs & RFDs for ACP v1/v2 (session methods, quota & idempotency) and Rust Windows rustdoc fixes
 - **[Javis603/token-monitor](https://github.com/Javis603/token-monitor)** — Added per-tool session subtotal reporting
 - **[zszz3/AgentRecall](https://github.com/zszz3/AgentRecall)** — Implemented local session indexing for multiple coding agents (Antigravity, Qwen Code, Kimi Code) and fixed JSONB persistence edge cases
-- **[william0wang/zcode-acp](https://github.com/william0wang/zcode-acp)** — Core contributor to the ACP v2 relay: session resume/replay, cursor pagination, retry coalescing, and Windows compatibility
-- **[zszz3/AgentHerd](https://github.com/zszz3/AgentHerd)** — Integrated ZCode via `zcode-acp` and fixed a Windows wrapped-shell safety rule edge case
 - **[ZakoJob](https://github.com/Dopetaiga/ZakoJob)** *(personal project)* — Local-first job application tracker & interview calendar built with TypeScript
 
 ### 🛠️ Tech stack
