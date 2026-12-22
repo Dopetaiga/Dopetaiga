@@ -17,6 +17,8 @@
 
 ### 🧑‍💻 About me
 
+<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="200" align="right" alt="cat typing" />
+
 - 🎓 Studying at **Southeast University (SEU)**, based in Shanghai
 - 🤖 I build tools that help developers **coordinate coding agents**, resume interrupted sessions, and review sensitive actions.
 - 🧑‍💻 I mostly write **TypeScript** and **Python** and contribute to **[Jujutsu (jj-vcs)](https://github.com/jj-vcs/jj)**.
